@@ -5,7 +5,7 @@ usage() {
   cat <<'EOF'
 Usage: bash scripts/install.sh [--dry-run] [--backup]
 
-Link Zsh, WezTerm, Neovim, OpenCode, Claude Code, IdeaVim, Git and macOS key
+Link Zsh, WezTerm, Neovim, OpenCode, Claude Code, Codex, IdeaVim, Git and macOS key
 bindings to this checkout.
 Only selected configuration files are linked for the AI tools; their data
 directories stay untouched. No packages are installed.
@@ -35,6 +35,7 @@ sources=(
   "$repo_root/opencode/.config/opencode/AGENTS.md"
   "$repo_root/claude/.claude/settings.json"
   "$repo_root/claude/.claude/CLAUDE.md"
+  "$repo_root/codex/.codex/AGENTS.md"
   "$repo_root/ideavim/.ideavimrc"
   "$repo_root/git/.gitconfig"
   "$repo_root/git/.config/git/ignore"
@@ -49,6 +50,7 @@ relative_targets=(
   ".config/opencode/AGENTS.md"
   ".claude/settings.json"
   ".claude/CLAUDE.md"
+  ".codex/AGENTS.md"
   ".ideavimrc"
   ".gitconfig"
   ".config/git/ignore"
